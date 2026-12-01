@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ====== Paleta institucional UTEQ ====== -->
+    <color name="uteq_green">#5B9A3C</color>
+    <color name="uteq_green_dark">#3F7A2A</color>
+    <color name="uteq_green_light">#4CAF50</color>
+    <color name="uteq_yellow">#C9C900</color>
+    <color name="uteq_investigacion">#CA9E12</color>
+    <color name="uteq_blue">#1565C0</color>
+    <color name="uteq_blue_light">#3F6FD1</color>
+    <color name="uteq_red">#E53935</color>
+    <color name="uteq_link">#5B3E96</color>
+
+    <!-- ====== Neutros ====== -->
+    <color name="gris_texto">#424242</color>
+    <color name="gris_secundario">#757575</color>
+    <color name="gris_divisor">#E0E0E0</color>
+    <color name="fondo_pantalla">#FFFFFF</color>
+    <color name="fondo_placeholder">#EEEEEE</color>
+</resources>

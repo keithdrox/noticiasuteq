@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UTEQ Noticias</string>
+
+    <!-- ====== Menú principal ====== -->
+    <string name="menu_titulo">UTEQ Noticias</string>
+    <string name="menu_subtitulo">Información institucional</string>
+    <string name="menu_noticias">Noticias</string>
+    <string name="menu_videos">Videos</string>
+    <string name="menu_revistas">Revistas</string>
+
+    <!-- ====== Pie de página ====== -->
+    <string name="pie_pagina">UTEQ 2025</string>
+
+    <!-- ====== Noticias ====== -->
+    <string name="noticias_titulo">Noticias</string>
+    <string name="noticia_publicada">Publicada el: %1$s</string>
+
+    <!-- ====== Videos ====== -->
+    <string name="videos_titulo">Videos</string>
+    <string name="video_publicado">Publicado el: %1$s</string>
+
+    <!-- ====== Revistas ====== -->
+    <string name="revistas_titulo">Revistas</string>
+    <string name="revista_titulo_defecto">Revista Mensual UTEQ</string>
+    <string name="revista_anio_mes">Año: %1$s Mes %2$s</string>
+
+    <!-- ====== Genéricos ====== -->
+    <string name="sin_registros">No hay registros</string>
+    <string name="error_red">No se pudo conectar. Revisa tu conexión a Internet.</string>
+    <string name="error_enlace">No se encontró una aplicación para abrir el enlace</string>
+    <string name="error_config">Falta configurar SUPABASE_URL y SUPABASE_ANON_KEY en local.properties</string>
+    <string name="cargando">Cargando…</string>
+
+    <!-- ====== Accesibilidad ====== -->
+    <string name="cd_logo_uteq">Logo de la Universidad Técnica Estatal de Quevedo</string>
+    <string name="cd_escudo_uteq">Escudo de la UTEQ</string>
+    <string name="cd_logo_youtube">YouTube UTEQ Noticias</string>
+    <string name="cd_calendario">Fecha de publicación</string>
+    <string name="cd_enlace">Enlace</string>
+    <string name="cd_pdf">Documento PDF</string>
+    <string name="cd_youtube">Video de YouTube</string>
+</resources>

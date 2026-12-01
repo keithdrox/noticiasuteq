@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- Igual que en modo claro: las pantallas de la app son blancas siempre. -->
+    <style name="Base.Theme.Noticiasuteq" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorSecondary">@color/uteq_green_light</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

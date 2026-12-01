@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_pantalla"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    tools:context=".MainActivity">
+
+    <!-- Logo UTEQ completo -->
+    <ImageView
+        android:id="@+id/imgLogoMenu"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginTop="24dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="@string/cd_logo_uteq"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logouteq" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="@string/menu_subtitulo"
+        android:textColor="@color/gris_secundario"
+        android:textSize="16sp" />
+
+    <!-- Botones de navegación -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNoticias"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="32dp"
+        android:text="@string/menu_noticias"
+        android:textSize="18sp"
+        app:backgroundTint="@color/uteq_green"
+        app:cornerRadius="14dp"
+        app:icon="@drawable/ic_noticias"
+        app:iconGravity="textStart"
+        app:iconTint="@color/white" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVideos"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="14dp"
+        android:text="@string/menu_videos"
+        android:textSize="18sp"
+        app:backgroundTint="@color/uteq_green"
+        app:cornerRadius="14dp"
+        app:icon="@drawable/ic_youtube"
+        app:iconGravity="textStart"
+        app:iconTint="@color/white" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRevistas"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="14dp"
+        android:text="@string/menu_revistas"
+        android:textSize="18sp"
+        app:backgroundTint="@color/uteq_green"
+        app:cornerRadius="14dp"
+        app:icon="@drawable/ic_pdf"
+        app:iconGravity="textStart"
+        app:iconTint="@color/white" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Pie de página -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="8dp"
+        android:text="@string/pie_pagina"
+        android:textColor="@color/gris_secundario"
+        android:textSize="14sp" />
+</LinearLayout>

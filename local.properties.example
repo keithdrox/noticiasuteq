@@ -1,0 +1,15 @@
+## ---------------------------------------------------------------------------
+## Plantilla de configuracion local.
+## Copia este archivo como "local.properties" y reemplaza los valores.
+## local.properties esta en .gitignore: NO se sube al repositorio.
+## ---------------------------------------------------------------------------
+
+## Ruta del SDK de Android. Android Studio la escribe automaticamente al abrir
+## el proyecto, por eso normalmente no hace falta tocarla.
+sdk.dir=C\:\\Users\\TU_USUARIO\\AppData\\Local\\Android\\Sdk
+
+## URL del proyecto de Supabase (Settings > API > Project URL)
+SUPABASE_URL=https://TU-PROYECTO.supabase.co
+
+## Clave publicable (anon / publishable key). NUNCA uses service_role en Android.
+SUPABASE_ANON_KEY=TU_CLAVE_PUBLICABLE
